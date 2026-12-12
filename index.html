@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#104332">
+  <meta name="robots" content="noindex,nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+  <meta name="description" content="Demonstração da Garagem do Serginho. Catálogo e pedidos fictícios para teste.">
+  <title>Garagem do Serginho | Demonstração</title>
+  <link rel="icon" href="./assets/icon-192.png">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./demo.js"></script>
+</head>
+<body>
+  <header class="top"><div class="shell top-inner">
+    <a href="./" class="brand"><span class="brand-mark"><img src="./assets/icon-192.png" alt=""></span><span><strong>Sergio Souza Bebidas E Gás</strong><small>AMBIENTE DE TESTE</small></span></a>
+    <span class="badge open"><span></span>Demonstração</span>
+  </div></header>
+  <main class="shell shop-main">
+    <div class="catalog-heading">
+      <h1>O que vai pedir hoje?</h1>
+      <p>Experimente o catálogo e o carrinho com produtos e preços fictícios.</p>
+    </div>
+    <p class="notice">Ambiente de demonstração. A simulação não solicita dados pessoais nem gera pedidos reais.</p>
+    <label class="search"><span class="visually-hidden">Buscar produtos</span><input id="search" type="search" placeholder="Buscar cerveja, gás, carvão…"></label>
+    <nav id="categories" class="categories" aria-label="Categorias"></nav>
+    <div class="section-heading"><h2 id="category-title">Mais pedidos</h2><span id="product-count" aria-live="polite"></span></div>
+    <div id="products" class="products"></div>
+  </main>
+  <div id="cart-bar" class="cart-bar" hidden><div class="shell cart-float">
+    <button type="button" class="cart-launch" id="open-cart">
+      <span class="cart-tally"><small id="cart-count"></small><strong id="cart-subtotal"></strong></span>
+      <span class="cart-cta">Ver pedido</span>
+    </button>
+  </div></div>
+  <dialog id="cart-dialog" class="sheet" aria-labelledby="cart-title">
+    <div class="sheet-handle"></div>
+    <header class="sheet-header"><h2 id="cart-title">Seu pedido de teste</h2><button type="button" class="icon-button" id="close-cart" aria-label="Fechar carrinho">×</button></header>
+    <div class="sheet-body"><div id="cart-lines"></div><div id="cart-totals" class="totals"></div></div>
+    <div class="sheet-actions"><button type="button" class="primary wide" id="simulate">Simular pedido</button></div>
+  </dialog>
+  <dialog id="success-dialog" class="sheet" aria-labelledby="success-title">
+    <div class="sheet-handle"></div>
+    <header class="sheet-header"><h2 id="success-title">Pedido simulado</h2></header>
+    <div class="sheet-body stack">
+      <p id="success-amount"></p>
+      <p>A demonstração termina aqui. Nenhuma mensagem foi enviada.</p>
+      <button type="button" class="primary" id="close-success">Voltar ao catálogo</button>
+    </div>
+  </dialog>
+  <noscript>Ative o JavaScript para experimentar o carrinho da demonstração.</noscript>
+</body>
+</html>
